@@ -1,11 +1,22 @@
+# SaaS Dashboard
 
-  # SaaS Dashboard UI Design
+Учебный интерфейс SaaS-сервиса: дашборд, задачи, аналитика и настройки. Данные моковые — запросов к API нет.
 
-  This is a code bundle for SaaS Dashboard UI Design. The original project is available at https://www.figma.com/design/3OoQJL21yRYNgTT7K0oaSI/SaaS-Dashboard-UI-Design.
+**Демо:** https://hakkee94.github.io/saas-dashboard/
 
-  ## Running the code
+## Стек
 
-  Run `npm i` to install the dependencies.
+React 18, React Router 7, Vite 6, Tailwind CSS 4.
 
-  Run `npm run dev` to start the development server.
-  
+## Запуск
+
+```bash
+npm install
+npm run dev
+```
+
+Проект публикуется на GitHub Pages через GitHub Actions: `.github/workflows/deploy-pages.yml`.
+
+## Макет
+
+[Figma — SaaS Dashboard UI Design](https://www.figma.com/design/3OoQJL21yRYNgTT7K0oaSI/SaaS-Dashboard-UI-Design)
